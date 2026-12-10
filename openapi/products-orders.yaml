@@ -50,6 +50,9 @@ components:
           type: string
         price:
           type: number
+        description:
+          type: string
+          nullable: true
     CreateOrderRequest:
       type: object
       required: [productId, quantity]
